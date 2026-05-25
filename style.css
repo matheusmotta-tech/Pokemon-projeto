@@ -1,20 +1,35 @@
 p {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: yellow;
     -webkit-text-stroke-width: 0.5px;
     -webkit-text-stroke-color: black;
 }
 
 h1 {
-    color: red;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
     -webkit-text-stroke-width: 0.5px;
     -webkit-text-stroke-color: black;
+
+} h1 img {
+    width: 280px;
+    margin-left: -35px;
+    margin-right: -35px;
 
 }
 
 body {
-    font-family: "Press Start 2P", system-ui;
 
-    background-image: url('1.jpeg');
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+    background-image: url('images/5.jpeg');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
