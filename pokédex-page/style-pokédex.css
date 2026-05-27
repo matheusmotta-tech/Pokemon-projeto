@@ -1,0 +1,92 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+
+.meubotao {
+    position: relative;
+    width: 150px;
+    height: 50px;
+    top: -80px;
+    left: 420px;
+    border-radius: 10px;
+    box-shadow: 0px 6px 0px #313738;
+    border: none;
+    background-color: #545143;
+    color: white;
+
+}
+
+.meubotao:active {
+    box-shadow: none;
+    top: -74px;
+}
+
+#prev {
+
+    margin-right: 20px;
+}
+
+body {
+
+    width: 100%;
+    height: 100%;
+
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+    background-image: url('background/3.jpeg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+}
+
+#pokédexfundo {
+
+    margin-top: 7%;
+    width: 50%;
+    margin-right: 15%;
+
+}
+
+#filtro {
+    position: relative;
+    left: -210px;
+    top: -190px;
+    width: 320px;
+    height: 35px;
+    box-shadow: -2px 3px 5px black;
+    background: #fff;
+    border: none;
+    border-radius: 5px;
+    font-family: "Press Start 2P", system-ui;
+}
+
+#botaoneon {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    bottom: 690px;
+    right: 338px;
+    filter: blur(10px);
+    background: rgba(126, 249, 241, 0);
+    animation: piscar alternate infinite 1s;
+
+    
+}
+
+@keyframes piscar {
+    0% {
+        filter: blur(10px);
+    background: rgba(126, 249, 241, 0);
+    }
+    100% {
+        filter: blur(10px);
+    background: rgba(126, 249, 241, 1);
+    }
+}

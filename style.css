@@ -57,7 +57,7 @@ body {
 
     text-align: center;
     font-family: "Press Start 2P", system-ui;
-    background-image: url('images/5.jpeg');
+    background-image: url('background/5.jpeg');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -81,7 +81,7 @@ body {
 .ibalao {
     position: relative;
     width: 600px;
-    top: -150px;
+    top: -118px;
     z-index: -10;
 
 }
