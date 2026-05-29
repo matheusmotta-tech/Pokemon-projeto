@@ -37,7 +37,7 @@ body {
 
     text-align: center;
     font-family: "Press Start 2P", system-ui;
-    background-image: url('background/3.jpeg');
+    background-image: url('background/2.jpeg');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -77,16 +77,51 @@ body {
     background: rgba(126, 249, 241, 0);
     animation: piscar alternate infinite 1s;
 
-    
+
 }
 
 @keyframes piscar {
     0% {
         filter: blur(10px);
-    background: rgba(126, 249, 241, 0);
+        background: rgba(126, 249, 241, 0);
     }
+
     100% {
         filter: blur(10px);
-    background: rgba(126, 249, 241, 1);
+        background: rgba(126, 249, 241, 1);
     }
+}
+
+#cartaoblur {
+    position: absolute;
+    top: 57%;
+    left: 63%;
+
+    transform: translate(-50%, -50%);
+
+    width: 365px;
+    height: 410px;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+}
+
+#cartao2 {
+    position: absolute;
+    top: 30%;
+    right: 80%;
+
+    transform: translate(-50%, -50%);
+
+    width: 365px;
+    height: 410px;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
 }
